@@ -2,6 +2,10 @@
 
 An interactive visual study in emotion, motion, and atmosphere. Choose a mood and watch the page transform its palette, typography, layout, and canvas particle behavior around it.
 
+## Live site
+
+Visit **[Mood Generator](https://xiaoyue-xx.github.io/mood-generator/)** to try the experience.
+
 ## Run locally
 
 Open `index.html` in a modern browser. No build step, dependencies, backend, or package manager is required.
