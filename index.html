@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9eee4">
+    <meta name="description" content="An interactive visual study in emotion, motion, and atmosphere.">
+    <title>Mood Generator — Interactive Emotion Experience</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-mood="calm">
+    <!-- The canvas is the shared atmospheric layer; JavaScript adapts it to each mood. -->
+    <canvas class="particle-field" aria-hidden="true"></canvas>
+
+    <div class="page-shell">
+      <header class="masthead">
+        <a class="wordmark" href="#" aria-label="Mood Generator home" data-home>
+          <span>MOOD GENERATOR</span>
+          <span class="wordmark-subtitle">INTERACTIVE EMOTION EXPERIENCE</span>
+        </a>
+        <span class="edition">A STUDY IN FEELING <span>—</span> 001</span>
+      </header>
+
+      <main>
+        <!-- Landing state -->
+        <section class="landing view is-active" aria-labelledby="landing-title">
+          <div class="landing-copy">
+            <p class="eyebrow">A small check-in with yourself</p>
+            <h1 id="landing-title">HOW ARE<br>YOU FEELING<span class="question-mark">?</span></h1>
+            <div class="landing-bottom">
+              <p class="instruction">Select a mood and let the interface<br class="desktop-break"> change with you.</p>
+              <span class="index-note">01 — 05<br>CHOOSE A STATE</span>
+            </div>
+          </div>
+
+          <nav class="mood-list" aria-label="Choose a mood">
+            <button class="mood-choice" type="button" data-select-mood="calm">
+              <span class="choice-number">01</span><span class="choice-name">CALM</span><span class="choice-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="mood-choice" type="button" data-select-mood="happy">
+              <span class="choice-number">02</span><span class="choice-name">HAPPY</span><span class="choice-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="mood-choice" type="button" data-select-mood="dreamy">
+              <span class="choice-number">03</span><span class="choice-name">DREAMY</span><span class="choice-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="mood-choice" type="button" data-select-mood="energetic">
+              <span class="choice-number">04</span><span class="choice-name">ENERGETIC</span><span class="choice-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="mood-choice" type="button" data-select-mood="melancholy">
+              <span class="choice-number">05</span><span class="choice-name">MELANCHOLY</span><span class="choice-arrow" aria-hidden="true">↗</span>
+            </button>
+            <span class="list-caption">CHOOSE WHAT FEELS CLOSEST</span>
+          </nav>
+        </section>
+
+        <!-- Mood state: copy and layout update in place without a page reload. -->
+        <section class="mood-view view" aria-labelledby="mood-title" aria-hidden="true">
+          <div class="mood-meta">
+            <span class="mood-counter">MOOD STUDY <b>—</b> <span data-mood-number>01</span></span>
+            <button class="change-button" type="button" data-change-mood>CHANGE MOOD <span aria-hidden="true">↗</span></button>
+          </div>
+
+          <div class="mood-composition">
+            <p class="mood-overline" data-mood-overline>AN EXERCISE IN STILLNESS</p>
+            <h1 id="mood-title" class="mood-title" data-mood-title>CALM</h1>
+            <div class="mood-caption">
+              <p class="mood-descriptors" data-mood-descriptors>slow down<br>take your time</p>
+              <p class="mood-phrase" data-mood-phrase>“nothing needs to happen right now.”</p>
+            </div>
+            <span class="orbit-word" aria-hidden="true" data-orbit-word>inhale</span>
+          </div>
+
+          <p class="canvas-note" aria-hidden="true">MOVE THROUGH THE FIELD <span>·</span> <b data-canvas-number>01</b></p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>MOOD GENERATOR</span>
+        <span>INTERACTIVE WEB EXPERIENCE</span>
+        <span>VISUAL DESIGN + CREATIVE CODING</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,3 @@
+# Keep unrelated media and local system files out of the source repository.
+*.mp4
+.DS_Store
